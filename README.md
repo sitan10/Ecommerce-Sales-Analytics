@@ -1,20 +1,29 @@
-# E-Commerce Sales Analytics Dashboard
-
-An end-to-end E-Commerce Sales Analytics project using **MySQL, Excel, and Power BI** to analyze sales performance, customer behavior, revenue trends, and payment patterns.
+# E-Commerce Sales Analysis
 
 ## Project Overview
 
-The objective of this project is to transform raw e-commerce data into meaningful business insights and an interactive Power BI dashboard.
+This project is based on an e-commerce sales dataset. The aim is to understand basic business performance by analyzing sales, orders, customers, and payment information.
 
-## Tools & Technologies
+I used MySQL to explore the data and Power BI to create a dashboard that presents important business metrics and sales trends.
 
-- **MySQL** – Data querying and analysis
-- **Microsoft Excel** – Data exploration and preparation
-- **Power BI** – Data visualization and dashboard development
+## Objectives
+
+- Understand the overall sales performance.
+- Track revenue and order-related metrics.
+- Analyze monthly revenue trends.
+- Compare sales across different cities.
+- Understand customer revenue contribution.
+- Explore customer payment preferences.
+
+## Tools Used
+
+- **MySQL:** Used SQL queries to explore and analyze the data.
+- **Microsoft Excel:** Used for basic data exploration and preparation.
+- **Power BI:** Used to create charts, KPI cards, and a business dashboard.
 
 ## Dataset
 
-The project contains five datasets:
+The project contains five CSV files:
 
 - Categories
 - Customers
@@ -22,9 +31,9 @@ The project contains five datasets:
 - Payments
 - Products
 
-## Dashboard Highlights
+## Key Performance Indicators
 
-The Power BI dashboard includes:
+The dashboard includes:
 
 - Total Revenue
 - Total Orders
@@ -32,26 +41,44 @@ The Power BI dashboard includes:
 - Average Order Value
 - Total Quantity Sold
 - Total Discounts
-- Monthly Revenue Trend
-- City-wise Revenue Analysis
-- Payment Method Distribution
-- Top 10 Customers by Revenue
 
-## Key Objectives
+## Dashboard Analysis
 
-- Analyze overall sales performance.
-- Identify high-performing cities.
-- Understand customer purchasing patterns.
-- Examine payment method distribution.
-- Track monthly revenue trends.
-- Identify top revenue-generating customers.
+The dashboard covers four main areas:
+
+**1. Monthly Revenue Trend**
+
+Shows how revenue changes across different months.
+
+**2. City-wise Revenue Analysis**
+
+Compares revenue generated from different cities.
+
+**3. Payment Method Distribution**
+
+Shows how transactions are distributed across different payment methods.
+
+**4. Top 10 Customers by Revenue**
+
+Identifies the customers contributing the highest revenue.
 
 ## Project Files
 
-All dataset CSV files and the Power BI dashboard PDF are available in this repository.
+- Power BI Dashboard (PDF)
+- CSV Dataset Files
+- SQL Analysis Queries (to be added)
 
-## Author
+## Key Learnings
 
-**Sitan Pipare**
+Through this project, I gained practical experience in:
 
-B.Tech – Computer Science & Engineering
+- Working with structured datasets.
+- Writing basic SQL queries.
+- Understanding business KPIs.
+- Analyzing sales and customer data.
+- Creating dashboards using Power BI.
+
+## Project Scope
+
+This project focuses on basic descriptive analysis of e-commerce data. The dashboard presents historical information and helps understand existing business performance. It does not include predictive modelling or advanced forecasting.
+
