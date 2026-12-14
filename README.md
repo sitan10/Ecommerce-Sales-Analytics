@@ -1,3 +1,6 @@
+## Dashboard Preview
+
+![E-Commerce Sales Dashboard](dashboard-preview.png)
 # E-Commerce Sales Analysis
 
 ## Project Overview
