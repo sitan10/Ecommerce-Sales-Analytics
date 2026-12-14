@@ -5,28 +5,29 @@
 
 ## Project Overview
 
-This project is based on an e-commerce sales dataset. The aim is to understand basic business performance by analyzing sales, orders, customers, and payment information.
+This project focuses on analyzing e-commerce sales data to understand business performance, revenue trends, customer behavior, and payment preferences.
 
-I used MySQL to explore the data and Power BI to create a dashboard that presents important business metrics and sales trends.
+Using MySQL for data analysis and Power BI for visualization, I developed an interactive dashboard to present key business metrics and generate meaningful insights from historical sales data.
 
-## Objectives
+## Business Objectives
 
-- Understand the overall sales performance.
+- Understand overall sales performance.
 - Track revenue and order-related metrics.
 - Analyze monthly revenue trends.
-- Compare sales across different cities.
-- Understand customer revenue contribution.
-- Explore customer payment preferences.
+- Compare revenue across different cities.
+- Identify top revenue-generating customers.
+- Understand customer payment preferences.
 
-## Tools Used
+## Tools & Technologies
 
-- **MySQL:** Used SQL queries to explore and analyze the data.
-- **Microsoft Excel:** Used for basic data exploration and preparation.
-- **Power BI:** Used to create charts, KPI cards, and a business dashboard.
+- **MySQL:** Data exploration, SQL queries, and business analysis.
+- **Microsoft Excel:** Basic data exploration and preparation.
+- **Microsoft Power BI:** Dashboard creation, KPI cards, and data visualization.
+- **GitHub:** Project documentation and version control.
 
-## Dataset
+## Dataset Description
 
-The project contains five CSV files:
+The project uses five CSV files:
 
 - Categories
 - Customers
@@ -34,54 +35,83 @@ The project contains five CSV files:
 - Payments
 - Products
 
-## Key Performance Indicators
+These datasets contain information related to products, customers, orders, categories, and payment transactions.
 
-The dashboard includes:
+## Key Performance Indicators (KPIs)
 
-- Total Revenue
-- Total Orders
-- Total Customers
-- Average Order Value
-- Total Quantity Sold
-- Total Discounts
+The dashboard tracks six important business metrics:
 
-## Dashboard Analysis
+| KPI | Value |
+|---|---:|
+| Total Revenue | 662.89K |
+| Total Orders | 539 |
+| Total Customers | 211 |
+| Average Order Value | 1.23K |
+| Total Quantity Sold | 27K |
+| Total Discounts | 98.10K |
 
-The dashboard covers four main areas:
+## Power BI Dashboard Analysis
+
+The dashboard includes four visualizations:
 
 **1. Monthly Revenue Trend**
 
-Shows how revenue changes across different months.
+Analyzes monthly revenue patterns to understand changes in sales performance over time.
 
 **2. City-wise Revenue Analysis**
 
-Compares revenue generated from different cities.
+Compares revenue generated across different cities to identify high-performing locations.
 
 **3. Payment Method Distribution**
 
-Shows how transactions are distributed across different payment methods.
+Visualizes transaction distribution across different payment methods.
 
 **4. Top 10 Customers by Revenue**
 
-Identifies the customers contributing the highest revenue.
+Identifies the ten customers contributing the highest revenue.
 
-## Project Files
+## SQL Analysis
 
-- Power BI Dashboard (PDF)
-- CSV Dataset Files
-- SQL Analysis Queries (to be added)
+SQL was used to explore the dataset and perform business analysis, including:
+
+- Revenue analysis.
+- Order analysis.
+- Customer revenue contribution.
+- City-wise sales comparison.
+- Payment method analysis.
+- Monthly revenue analysis.
+
+### SQL Scripts
+
+- `01_ecommerce_data_setup.sql`
+- `02_ecommerce_sales_analysis.sql`
 
 ## Key Learnings
 
 Through this project, I gained practical experience in:
 
 - Working with structured datasets.
-- Writing basic SQL queries.
+- Writing SQL queries for business analysis.
 - Understanding business KPIs.
 - Analyzing sales and customer data.
-- Creating dashboards using Power BI.
+- Creating business dashboards using Power BI.
+- Presenting data through meaningful visualizations.
 
 ## Project Scope
 
-This project focuses on basic descriptive analysis of e-commerce data. The dashboard presents historical information and helps understand existing business performance. It does not include predictive modelling or advanced forecasting.
+This project focuses on descriptive analysis of historical e-commerce sales data. It helps understand existing business performance through KPIs and visualizations. Predictive modelling and advanced forecasting are outside the scope of this project.
 
+## Project Files
+
+- Power BI Dashboard (`.pbix`)
+- Dashboard Preview (`.png`)
+- Dashboard PDF (`.pdf`)
+- Five CSV dataset files
+- SQL Setup Script
+- SQL Analysis Script
+
+## Author
+
+**Sitan Pipare**
+
+GitHub: [sitan10](https://github.com/sitan10)
